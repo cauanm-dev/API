@@ -28,8 +28,8 @@ Certifique-se de ter o Python e o servidor PostgreSQL instalados.
 ### 2. Configuração do Ambiente e Instalação
 Clone o repositório e instale as ferramentas necessárias:
 ```bash
-git clone [https://github.com/SeuUsuario/sua-api-clientes.git](https://github.com/SeuUsuario/sua-api-clientes.git)
-cd sua-api-clientes
+git clone https://github.com/cauanm-dev/API.git
+cd API
 pip install fastapi uvicorn sqlalchemy psycopg2-binary python-dotenv
 
 3. Configuração da Base de Dados
@@ -48,4 +48,5 @@ uvicorn main:app --reload
 
 5. Testar e Interagir
 Com o servidor a correr, abra o seu navegador de internet e aceda à documentação interativa gerada automaticamente (Swagger UI) para testar os envios e leituras de dados:
+
 👉 http://127.0.0.1:8000/docs
